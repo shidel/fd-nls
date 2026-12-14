@@ -1,16 +1,17 @@
-# Language: Polish (MAZOVIA) (Codepage???)
-# Translated by Mateusz Viste
-# Polish letters encoded in the MAZOVIA standard
-
-2.0:Niepoprawny parametr\r\n
-0.0:    SORT [/R] [/+num] [/?]\r\n
-0.1:    /R    Odwraca kolejnoûç\r\n
-0.2:    /N    WíÜcza obsíugë NLS\r\n
-0.3:    /+num Uruchamia sortowanie kolumn num, bazowane na 1\r\n
-0.4:    /?    Pomoc\r\n
-2.1:BíÜd w odczycie tablicy NLS\r\n
-2.2:NLS wymaga DOS w wersji 3.3 lub nowszej!\r\n
-2.3:SORT: Nie moßna otworzyç pliku 
-2.4: do odczytu\n
-2.5:SORT: Zbyt maío pamiëci\r\n
-2.6:SORT: Liczba rekord¢w przekroczyía obsíugiwane maksimum\r\n
+# Language: Polish
+# Codepage: 852
+# Translation: reviewed by Piotr Okrutny in Weblate, 2026-10 (human review, AI-assisted draft)
+# Based on: translation by Mateusz Viste (2004), see ../nls-old-mazovia/
+# Source: sort.pl.UTF-8; sort.pl (CP852) and sort.mz (Mazovia) are generated from it - edit only the UTF-8 file.
+2.0:Nieprawidàowy parametr\r\n
+0.0:    SORT [/R] [/+num] [/A] [/?] [plik]\r\n
+0.1:    /R    Odwraca kolejnoòÜ sortowania\r\n
+0.2:    /A    Sortuje wg kod¢w ASCII zamiast porz•dku z COUNTRY\r\n
+0.3:    /+num Sortuje od kolumny num (kolumny liczone od 1)\r\n
+0.4:    /?    Wyòwietla pomoc\r\n
+2.1:Bà•d odczytu tablicy sortowania NLS\r\n
+2.2:Sortowanie wg kod¢w ASCII (stara wersja DOS-a).\r\n
+2.3:SORT: Nie moæna otworzyÜ pliku 
+2.4: do odczytu\r\n
+2.5:SORT: Za maào pami©ci\r\n
+2.6:SORT: Liczba wierszy przekracza maksimum\r\n
