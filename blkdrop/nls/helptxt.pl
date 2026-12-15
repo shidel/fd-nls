@@ -1,66 +1,59 @@
-# Language: Polish
-# File ending: PL
-# Codepage: 852
-# This translation was made by Google Gemini.
-# Please help the FreeDOS group to improve it.
+pl, cp852
+U¾ycie: BLKDROP.EXE [opcje]
 
-u¾ycie: BLKDROP.EXE [opcje]
+    [opcje]        Jasne, jakby jakiekolwiek opcje byˆy tu potrzebne
 
-    [opcje]      Jasne, jakby˜ naprawd© potrzebowaˆ jakiej˜ opcji
+BlockDrop wymaga myszy i komputera 386 lub lepszego z grafik¥ VGA. D«wi©ku
+jeszcze nie dodaˆem. Kiedy˜ dodam.
 
-BlockDrop wymaga myszy i komputera 386 lub lepszego z grafik¥ VGA. Nie
-zd¥¾yˆem jeszcze doda† d«wi©ku. Kiedy˜ si© uda.
+Zasada gry nie jest skomplikowana. W zale¾no˜ci od poziomu pewna liczba
+kolorowych i specjalnych blok¢w trafia w losowej kolejno˜ci do podajnika
+blok¢w.
 
-Podstawowa idea gry nie jest zbyt skomplikowana. W zale¾no˜ci od poziomu,
-pewna liczba kolorowych i specjalnych blok¢w jest umieszczana losowo w
-podajniku blok¢w.
+W prawym dolnym rogu ekranu jest podgl¥d podajnika. Pokazuje do 20 nast©pnych
+rz©d¢w blok¢w. Gdy blok dotrze do doˆu podajnika, jest wy˜wietlany
+w powi©kszeniu nad stref¥ zrzutu.
 
-Podgl¥d podajnika znajduje si© w prawym dolnym rogu ekranu. Pokazuje do 20
-nast©pnych rz©d¢w blok¢w. Gdy blok dotrze do dolnej cz©˜ci podajnika, jest
-wy˜wietlany bardziej szczeg¢ˆowo nad stref¥ zrzutu.
+W przeciwieästwie do niekt¢rych innych gier bloki nad stref¥ zrzutu spadaj¥
+pionowo i nie mo¾na ich przesuwa†. W koäcu l¥duj¥ na stosie. Dop¢ki nie
+wyl¥duj¥, nie da si© z nimi nic zrobi†.
 
-W przeciwieästwie do niekt¢rych innych gier, bloki nad stref¥ zrzutu spadaj¥
-pionowo w d¢ˆ i nie mo¾na ich przesuwa†. W koäcu l¥duj¥ na stosie. Dop¢ki nie
-wyl¥duj¥, s¥ niewra¾liwe na jakiekolwiek interakcje.
+Nie pozw¢l, aby bloki uˆo¾yˆy si© za wysoko. Zablokuj¥ podajnik, a ty stracisz
+¾ycie i poziom zacznie si© od nowa.
 
-Nie pozw¢l, aby bloki pi©trzyˆy si© zbyt wysoko. Zablokuj¥ one podajnik, a Ty
-stracisz ¾ycie, co zmusi Ci© do ponownego rozpocz©cia poziomu.
+Ale bez obaw: gdy bloki s¥ ju¾ na stosie, mo¾na je usuwa† na kilka sposob¢w
+i obni¾a† stos. Zwykle wystarczy klikn¥† grup© trzech lub wi©cej stykaj¥cych
+si© blok¢w, aby je usun¥†. Im wi©cej blok¢w w grupie, tym wi©cej punkt¢w.
 
-Ale nie martw si©, gdy bloki znajd¥ si© ju¾ na stosie, istnieje kilka sposob¢w
-na ich usuni©cie i skr¢cenie stosu. Zazwyczaj mo¾na klikn¥† na grup© trzech
-lub wi©cej blok¢w, aby je usun¥†. Im wi©cej blok¢w w tej grupie, tym wi©cej
-punkt¢w otrzymasz.
+S¥ te¾ twarde bloki (wygl¥daj¥ troch© jak czerwony X), kt¢rych nie da si©
+usun¥† klikni©ciem, bez wzgl©du na to, ile ich si© styka. Mo¾na si© ich pozby†,
+tylko detonuj¥c w pobli¾u zwykˆ¥ bomb©. Usuwa ona wszystkie bloki
+w najbli¾szym otoczeniu bomby.
 
-Istniej¥ twarde bloki (wygl¥daj¥ troch© jak czerwony X), kt¢rych nie mo¾na
-klikn¥†, aby je usun¥†, niezale¾nie od tego, ile ich si© styka. Mo¾esz si© ich
-pozby† tylko detonuj¥c w pobli¾u standardow¥ bomb©. Spowoduje to usuni©cie
-wszystkich blok¢w w bezpo˜rednim s¥siedztwie bomby.
+S¥ r¢wnie¾ specjalne kolorowe bomby, kt¢re usuwaj¥ ze stosu wszystkie bloki
+tego samego koloru. A tak¾e inne rodzaje blok¢w specjalnych.
 
-Istniej¥ r¢wnie¾ specjalne bloki z kolorowymi bombami, kt¢re usun¥ ze stosu
-wszystkie bloki tego samego koloru. Oraz inne rodzaje blok¢w do zadaä specjalnych.
+Gdy bloki s¥ usuwane ze stosu, spadaj¥ce bloki celowo chwil© si© wahaj¥, aby
+stos zd¥¾yˆ si© caˆkowicie osun¥†, zanim wyl¥duj¥.
 
-Gdy bloki s¥ usuwane ze stosu, spadaj¥ce bloki celowo wahaj¥ si© przez chwil©,
-aby pozwoli† stosowi na caˆkowite osuni©cie si© przed wyl¥dowaniem.
+Aha... Je˜li dojdziesz do wystarczaj¥co wysokiego poziomu i zobaczysz czaszk©
+ze skrzy¾owanymi piszczelami, nie klikaj jej. To natychmiastowa ˜mier†. To
+jedyny blok, kt¢rego nigdy nie chcesz klikn¥†.
 
-O... Je˜li dotrzesz do wystarczaj¥co wysokiego poziomu i przypadkiem zobaczysz
-czaszk© z piszczelami, nie klikaj na ni¥. To natychmiastowa ˜mier†. To jedyny
-blok, w kt¢ry nigdy nie chcesz klikn¥†.
+W trakcie gry mo¾esz klawiszami -/+ troch© spowolni† lub przyspieszy† gr©. Nie
+ma to wpˆywu na wynik i jest przeznaczone dla do˜wiadczonych graczy, kt¢rzy
+mog¥ si© nudzi† na ni¾szych, wolniejszych poziomach.
 
-Podczas gry mo¾esz u¾ywa† -/+, aby czasem spowolni† lub przyspieszy† gr©. Nie
-ma to wpˆywu na Tw¢j wynik i jest przeznaczone dla do˜wiadczonych graczy,
-kt¢rzy mogliby si© nudzi† na ni¾szych, wolniejszych poziomach.
+Na pocz¥tku poziomu mo¾esz nacisn¥† Tab, aby go pomin¥†. Ale uwaga: kolejne
+poziomy s¥ tylko szybsze i trudniejsze.
 
-Na pocz¥tku poziomu mo¾esz nacisn¥† Tab, aby pomin¥† ten poziom. Ale ostrzegam,
-poziomy staj¥ si© tylko szybsze i trudniejsze.
+Obecnie bloki usuwane ze stosu osuwaj¥ si© tylko w d¢ˆ. Rozwa¾am jednak, aby
+przesuwaˆy si© te¾ do ˜rodka i wypeˆniaˆy puste kolumny. My˜l© te¾, ¾e gra mo¾e
+zbyt szybko robi† si© za trudna. By† mo¾e przyda si© korekta tempa wzrostu
+trudno˜ci. Wtedy zamiast ci¥gˆego przyspieszania gra mogˆaby zwi©ksza† liczb©
+jednocze˜nie spadaj¥cych blok¢w. Na razie jednak poczekam i zobacz©, co
+u¾ytkownicy my˜l¥ o grze.
 
-Obecnie, gdy bloki s¥ usuwane ze stosu, osiadaj¥ one tylko w kierunku dolnym.
-Rozwa¾am jednak, aby przesuwaˆy si© r¢wnie¾ do wewn¥trz, aby wypeˆni† puste
-kolumny. My˜l© te¾, ¾e gra mo¾e stawa† si© zbyt trudna zbyt szybko. Pewne
-korekty tempa trudno˜ci mog¥ by† wskazane. Wtedy, zamiast ci¥gˆego
-przyspieszania, mogˆoby doj˜† do zwi©kszenia liczby jednocze˜nie spadaj¥cych
-blok¢w. Ale na razie poczekam i zobacz©, co u¾ytkownicy my˜l¥ o grze do tej pory.
-
-Jestem pewien, ¾e reszt© wymy˜lisz sam.
+Reszt© na pewno rozgryziesz samodzielnie.
 
 :-)
-
