@@ -1,8 +1,7 @@
 ; Language: Polish
 ; File ending: pl
 ; Codepage: 852
-; This translation was made by Google Gemini.
-; Please help the FreeDOS group to improve it.
+; Translation: reviewed by Piotr Okrutny in Weblate, 2026-10 (human review, AI-assisted draft)
 
 ; English Langauge Resource and Translation File
 ; changes by W. Spiegl: added %0 and %1 in line 84

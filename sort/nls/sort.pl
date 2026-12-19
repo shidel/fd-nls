@@ -1,9 +1,8 @@
 # Language: Polish
 # Codepage: 852
-# Original translation (2004): Mateusz Viste
-# Updated to the current English file and reviewed by Piotr Okrutny, 2026
-# (draft prepared with AI assistance).
-
+# Translation: reviewed by Piotr Okrutny in Weblate, 2026-10 (human review, AI-assisted draft)
+# Based on: translation by Mateusz Viste (2004), see ../nls-old-mazovia/
+# Source: sort.pl.UTF-8; sort.pl (CP852) and sort.mz (Mazovia) are generated from it - edit only the UTF-8 file.
 2.0:Nieprawidˆowy parametr\r\n
 0.0:    SORT [/R] [/+num] [/A] [/?] [plik]\r\n
 0.1:    /R    Odwraca kolejno˜† sortowania\r\n
